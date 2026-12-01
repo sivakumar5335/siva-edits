@@ -1,0 +1,17 @@
+{
+  "deployment": {
+    "name": "api",
+    "stack": "node20",
+    "type": "advancedio",
+    "env_variables": {
+      "ADMIN_EMAILS": "",
+      "SEED_TOKEN": "",
+      "MAX_DELIVERY_KM": "12",
+      "FREE_DELIVERY_ABOVE_PAISE": "49900",
+      "PLATFORM_FEE_PAISE": "600"
+    }
+  },
+  "execution": {
+    "main": "index.js"
+  }
+}

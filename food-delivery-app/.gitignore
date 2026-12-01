@@ -1,0 +1,3 @@
+node_modules/
+.tmp_archive/
+.DS_Store

@@ -1,0 +1,15 @@
+{
+  "functions": {
+    "targets": [
+      "api"
+    ],
+    "ignore": [],
+    "source": "functions"
+  },
+  "slate": [
+    {
+      "name": "tastigo-web",
+      "source": "/Users/sivakumark/Documents/GitHub/siva-edits/siva-edits/food-delivery-app/web/dist"
+    }
+  ]
+}

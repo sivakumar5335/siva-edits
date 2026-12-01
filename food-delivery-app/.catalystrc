@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "27245000000285006",
+      "name": "MCPTest",
+      "domain": {
+        "id": "10140323251",
+        "name": "mcptest-873386669.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "873386669",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}
